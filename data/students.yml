@@ -433,11 +433,10 @@ students:
         title: "Aquasplash: uma abordagem em planejamento automatizado"
         en: "Aquasplash: an automated-planning approach"
       - kind: ic
-        status: ongoing
-        program: "PIBIC"
-        ends: "August 2026"
+        year: 2026
         title: "Planejamento automatizado para o jogo com transições complexas (Aquasplash)"
         en: "Automated planning for a game with complex transitions (Aquasplash)"
+        program: "PIBIC"
 
   - name: "Caio Felipe Rocha Rodrigues"
     github: "caio-felipee"
@@ -504,11 +503,10 @@ students:
         en: "LSASE: planning as satisfiability with SAS+ states and partially grounded actions"
         bdm: ""                                # not yet on BDM
       - kind: ic
-        status: ongoing
-        program: "PIBIC"
-        ends: "August 2026"
+        year: 2026
         title: "Investigação do uso de núcleos de insatisfatibilidade para identificação de problemas sem solução em planejamento automatizado"
         en: "Using unsatisfiability cores to detect unsolvable automated-planning problems"
+        program: "PIBIC"
 
   - name: "Arthur Grandão de Mello"
     github: ""

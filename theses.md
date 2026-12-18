@@ -29,10 +29,6 @@ still change.
 
 - **André Emanuel Bispo da Silva** (B.Sc. TCC, in progress). *Aquasplash: uma abordagem em planejamento automatizado (provisional title)*.
   <sub>Aquasplash: an automated-planning approach</sub>
-- **André Emanuel Bispo da Silva** (IC, PIBIC, expected August 2026). *Planejamento automatizado para o jogo com transições complexas (Aquasplash)*.
-  <sub>Automated planning for a game with complex transitions (Aquasplash)</sub>
-- **Carlos Eduardo Mota Alves** (IC, PIBIC, expected August 2026). *Investigação do uso de núcleos de insatisfatibilidade para identificação de problemas sem solução em planejamento automatizado*.
-  <sub>Using unsatisfiability cores to detect unsolvable automated-planning problems</sub>
 <!-- AUTOGEN:ONGOING:END -->
 
 ## Completed theses and dissertations

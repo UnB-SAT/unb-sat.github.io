@@ -25,6 +25,10 @@ projects later turned into theses or publications.
 
 #### Automated Planning
 
+- **André Emanuel Bispo da Silva** (IC, 2026). *Planejamento automatizado para o jogo com transições complexas (Aquasplash)*.  PIBIC
+  <sub>Automated planning for a game with complex transitions (Aquasplash)</sub>
+- **Carlos Eduardo Mota Alves** (IC, 2026). *Investigação do uso de núcleos de insatisfatibilidade para identificação de problemas sem solução em planejamento automatizado*.  PIBIC
+  <sub>Using unsatisfiability cores to detect unsolvable automated-planning problems</sub>
 - **Bruno Campos Ribeiro** (IC, 2024). *Do PDDL ao C: explorando novos caminhos com bni*.  PIBIC
   <sub>From PDDL to C: exploring new paths with bni</sub>
 - **Daniel dos Santos Barros de Sousa** (IC, 2024). *Planejamento automatizado para jogos de estratégia em tempo real*.
