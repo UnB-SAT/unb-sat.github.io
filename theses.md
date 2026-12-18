@@ -25,25 +25,10 @@ Work under way, not yet defended, so there is no public document yet. Titles may
 still change.
 
 <!-- AUTOGEN:ONGOING:START -->
-#### SAT & Pseudo-Boolean
-
-- **Arthur Grandão de Mello** (B.Sc. TCC, in progress). *Otimizador de campeonatos esportivos (provisional title)*.
-  <sub>Sports-championship optimizer</sub>
-
 #### Automated Planning
 
 - **André Emanuel Bispo da Silva** (B.Sc. TCC, in progress). *Aquasplash: uma abordagem em planejamento automatizado (provisional title)*.
   <sub>Aquasplash: an automated-planning approach</sub>
-- **Arthur Ribeiro e Sousa** (B.Sc. TCC, in progress). *GGP-LLM: um jogador GGP baseado em LLM (provisional title)*.
-  <sub>GGP-LLM: an LLM-based General Game Playing agent (joint TCC with Caio Felipe Rocha Rodrigues)</sub>
-- **Caio Felipe Rocha Rodrigues** (B.Sc. TCC, in progress). *GGP-LLM: um jogador GGP baseado em LLM (provisional title)*.
-  <sub>GGP-LLM: an LLM-based General Game Playing agent (joint TCC with Arthur Ribeiro e Sousa)</sub>
-- **Carlos Eduardo Mota Alves** (B.Sc. TCC, in progress). *Planejamento como satisfatibilidade: novas abordagens e estudo de caso (provisional title)*.
-  <sub>Planning as satisfiability: new approaches and a case study</sub>
-- **Guilherme Westphall** (B.Sc. TCC, in progress). *Escalonamento na Gollen Network com planejamento em inteligência artificial (provisional title)*.
-  <sub>Scheduling on the Gollen Network via AI planning (joint TCC with Lucas Martins Gabriel)</sub>
-- **Lucas Martins Gabriel** (B.Sc. TCC, in progress). *Escalonamento na Gollen Network com planejamento em inteligência artificial (provisional title)*.
-  <sub>Scheduling on the Gollen Network via AI planning (joint TCC with Guilherme Westphall)</sub>
 - **André Emanuel Bispo da Silva** (IC, PIBIC, expected August 2026). *Planejamento automatizado para o jogo com transições complexas (Aquasplash)*.
   <sub>Automated planning for a game with complex transitions (Aquasplash)</sub>
 - **Carlos Eduardo Mota Alves** (IC, PIBIC, expected August 2026). *Investigação do uso de núcleos de insatisfatibilidade para identificação de problemas sem solução em planejamento automatizado*.
@@ -55,6 +40,8 @@ still change.
 <!-- AUTOGEN:THESES:START -->
 #### SAT & Pseudo-Boolean
 
+- **Arthur Grandão de Mello** (B.Sc., 2026). *Otimizador de Calendário Esportivo: Um Estudo de Caso no Campeonato Brasileiro de Futebol*.
+  <sub>Sports-calendar optimizer: a case study on the Brazilian football championship</sub>
 - **Guilherme Puida Moreira** (B.Sc., 2025). *Modelagem Lógica do Quebra-Cabeça Binairo+*.
   <sub>Logical modeling of the Binairo+ puzzle</sub>
 - **Luís Henrique Pereira Taira** (B.Sc., 2023). *Uma implementação paralela em GPU do algoritmo Walksat*.  [thesis](https://bdm.unb.br/handle/10483/34524)
@@ -72,6 +59,16 @@ still change.
 
 #### Automated Planning
 
+- **Arthur Ribeiro e Sousa** (B.Sc., 2026). *GGP-LLM: Um jogador GGP baseado em LLM*.
+  <sub>GGP-LLM: an LLM-based General Game Playing agent (joint TCC with Caio Felipe Rocha Rodrigues)</sub>
+- **Caio Felipe Rocha Rodrigues** (B.Sc., 2026). *GGP-LLM: Um jogador GGP baseado em LLM*.
+  <sub>GGP-LLM: an LLM-based General Game Playing agent (joint TCC with Arthur Ribeiro e Sousa)</sub>
+- **Carlos Eduardo Mota Alves** (B.Sc., 2026). *LSASE: Planejamento como Satisfatibilidade com Estado SAS+ e Ações Parcialmente Aterradas*.
+  <sub>LSASE: planning as satisfiability with SAS+ states and partially grounded actions</sub>
+- **Guilherme Westphall de Queiroz** (B.Sc., 2026). *Escalonamento de tarefas na Golem Network com Planejamento em Inteligência Artificial*.
+  <sub>Task scheduling on the Golem Network via AI planning (joint TCC with Lucas Martins Gabriel)</sub>
+- **Lucas Martins Gabriel** (B.Sc., 2026). *Escalonamento de tarefas na Golem Network com Planejamento em Inteligência Artificial*.
+  <sub>Task scheduling on the Golem Network via AI planning (joint TCC with Guilherme Westphall de Queiroz)</sub>
 - **Bruno Campos Ribeiro** (B.Sc., 2025). *Optimisation of SAT-Based Planning via Hybrid and Prioritised Asynchronous Binary Search Strategies: an extension of the Madagascar planner*.
   <sub>Optimising SAT-based planning (an extension of the Madagascar planner)</sub>
 - **Igor e Silva Penha** (B.Sc., 2025). *Optimisation of SAT-Based Planning via Hybrid and Prioritised Asynchronous Binary Search Strategies: an extension of the Madagascar planner*.

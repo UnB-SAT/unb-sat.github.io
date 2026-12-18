@@ -447,10 +447,10 @@ students:
     theme: planning
     advisings:
       - kind: tcc
-        status: ongoing
-        provisional: true
-        title: "GGP-LLM: um jogador GGP baseado em LLM"
+        year: 2026
+        title: "GGP-LLM: Um jogador GGP baseado em LLM"
         en: "GGP-LLM: an LLM-based General Game Playing agent (joint TCC with Arthur Ribeiro e Sousa)"
+        bdm: ""                                # not yet on BDM
 
   - name: "Arthur Ribeiro e Sousa"
     github: "artrsousa1"
@@ -460,12 +460,12 @@ students:
     theme: planning
     advisings:
       - kind: tcc
-        status: ongoing
-        provisional: true
-        title: "GGP-LLM: um jogador GGP baseado em LLM"
+        year: 2026
+        title: "GGP-LLM: Um jogador GGP baseado em LLM"
         en: "GGP-LLM: an LLM-based General Game Playing agent (joint TCC with Caio Felipe Rocha Rodrigues)"
+        bdm: ""                                # not yet on BDM
 
-  - name: "Guilherme Westphall"
+  - name: "Guilherme Westphall de Queiroz"
     github: "west7"
     lattes: ""
     linkedin: ""
@@ -473,10 +473,10 @@ students:
     theme: planning
     advisings:
       - kind: tcc
-        status: ongoing
-        provisional: true
-        title: "Escalonamento na Gollen Network com planejamento em inteligência artificial"
-        en: "Scheduling on the Gollen Network via AI planning (joint TCC with Lucas Martins Gabriel)"
+        year: 2026
+        title: "Escalonamento de tarefas na Golem Network com Planejamento em Inteligência Artificial"
+        en: "Task scheduling on the Golem Network via AI planning (joint TCC with Lucas Martins Gabriel)"
+        bdm: ""                                # not yet on BDM
 
   - name: "Lucas Martins Gabriel"
     github: "martinsglucas"
@@ -486,10 +486,10 @@ students:
     theme: planning
     advisings:
       - kind: tcc
-        status: ongoing
-        provisional: true
-        title: "Escalonamento na Gollen Network com planejamento em inteligência artificial"
-        en: "Scheduling on the Gollen Network via AI planning (joint TCC with Guilherme Westphall)"
+        year: 2026
+        title: "Escalonamento de tarefas na Golem Network com Planejamento em Inteligência Artificial"
+        en: "Task scheduling on the Golem Network via AI planning (joint TCC with Guilherme Westphall de Queiroz)"
+        bdm: ""                                # not yet on BDM
 
   - name: "Carlos Eduardo Mota Alves"
     github: "CADU110"
@@ -499,10 +499,10 @@ students:
     theme: planning
     advisings:
       - kind: tcc
-        status: ongoing
-        provisional: true
-        title: "Planejamento como satisfatibilidade: novas abordagens e estudo de caso"
-        en: "Planning as satisfiability: new approaches and a case study"
+        year: 2026
+        title: "LSASE: Planejamento como Satisfatibilidade com Estado SAS+ e Ações Parcialmente Aterradas"
+        en: "LSASE: planning as satisfiability with SAS+ states and partially grounded actions"
+        bdm: ""                                # not yet on BDM
       - kind: ic
         status: ongoing
         program: "PIBIC"
@@ -518,10 +518,10 @@ students:
     theme: sat
     advisings:
       - kind: tcc
-        status: ongoing
-        provisional: true
-        title: "Otimizador de campeonatos esportivos"
-        en: "Sports-championship optimizer"
+        year: 2026
+        title: "Otimizador de Calendário Esportivo: Um Estudo de Caso no Campeonato Brasileiro de Futebol"
+        en: "Sports-calendar optimizer: a case study on the Brazilian football championship"
+        bdm: ""                                # not yet on BDM
 
 # -----------------------------------------------------------------------------
 #  Optional: people without a thesis record on file (e.g. paper co-authors).
